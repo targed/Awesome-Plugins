@@ -1,7 +1,7 @@
 url: https://www.klarna.com/.well-known/ai-plugin.json
-status: up
-code: 202
-responseTime: 163
-lastUpdated: 2026-11-29T03:44:31.325Z
+status: down
+code: 404
+responseTime: 254
+lastUpdated: 2026-11-29T18:47:01.925Z
 startTime: 2023-06-09T20:42:29.000Z
 generator: Upptime <https://github.com/upptime/upptime>
