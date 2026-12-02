@@ -1,7 +1,7 @@
 url: https://api.openai.com/.well-known/ai-plugin.json
 status: down
 code: 404
-responseTime: 100
-lastUpdated: 2026-12-01T11:48:48.204Z
+responseTime: 60
+lastUpdated: 2026-12-02T18:03:35.468Z
 startTime: 2023-06-09T20:42:07.000Z
 generator: Upptime <https://github.com/upptime/upptime>
