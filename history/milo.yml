@@ -1,7 +1,7 @@
 url: https://www.joinmilo.com/.well-known/ai-plugin.json
-status: down
-code: 402
-responseTime: 163
-lastUpdated: 2026-12-07T04:17:18.413Z
+status: up
+code: 200
+responseTime: 380
+lastUpdated: 2026-12-08T08:11:34.841Z
 startTime: 2023-06-09T21:58:50.000Z
 generator: Upptime <https://github.com/upptime/upptime>
