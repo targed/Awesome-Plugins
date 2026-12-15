@@ -1,7 +1,7 @@
 url: https://api.edmunds.com/.well-known/ai-plugin.json
 status: up
 code: 200
-responseTime: 340
-lastUpdated: 2026-12-14T10:28:45.873Z
+responseTime: 254
+lastUpdated: 2026-12-15T16:26:04.039Z
 startTime: 2023-06-19T01:07:11.000Z
 generator: Upptime <https://github.com/upptime/upptime>
