@@ -1,7 +1,7 @@
 url: https://vbout.com/.well-known/ai-plugin.json
-status: down
-code: 403
-responseTime: 62
-lastUpdated: 2026-12-18T02:20:15.066Z
+status: up
+code: 200
+responseTime: 625
+lastUpdated: 2026-12-18T04:46:13.920Z
 startTime: 2023-06-12T08:51:37.000Z
 generator: Upptime <https://github.com/upptime/upptime>
