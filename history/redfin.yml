@@ -1,7 +1,7 @@
 url: https://www.redfin.com/.well-known/ai-plugin.json
-status: up
-code: 200
-responseTime: 282
-lastUpdated: 2026-12-21T02:02:54.204Z
+status: down
+code: 404
+responseTime: 298
+lastUpdated: 2026-12-22T01:40:54.683Z
 startTime: 2023-06-09T21:59:01.000Z
 generator: Upptime <https://github.com/upptime/upptime>
