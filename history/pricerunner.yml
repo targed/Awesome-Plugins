@@ -1,7 +1,7 @@
 url: https://www.pricerunner.com/.well-known/ai-plugin.json
-status: up
-code: 202
-responseTime: 180
-lastUpdated: 2026-12-23T03:17:16.591Z
+status: down
+code: 404
+responseTime: 40
+lastUpdated: 2026-12-24T03:20:11.095Z
 startTime: 2023-06-09T21:58:57.000Z
 generator: Upptime <https://github.com/upptime/upptime>
