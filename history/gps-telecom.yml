@@ -1,7 +1,7 @@
 url: https://www.gps-telecom.com/.well-known/ai-plugin.json
-status: down
-code: 404
-responseTime: 1181
-lastUpdated: 2026-12-24T06:07:39.875Z
+status: up
+code: 200
+responseTime: 1355
+lastUpdated: 2026-12-24T19:47:01.009Z
 startTime: 2023-06-09T20:42:20.000Z
 generator: Upptime <https://github.com/upptime/upptime>
